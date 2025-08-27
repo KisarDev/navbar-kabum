@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar KaBuM - E-commerce</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar Principal -->
+    <nav class="navbar">
+        <div class="navbar__container">
+            <!-- Top header com informações da loja -->
+            <div class="navbar__header">
+                <div class="navbar__header-content">
+                    <span class="navbar__info">Frete grátis para todo Brasil</span>
+                    <div class="navbar__actions">
+                        <a href="#" class="navbar__link">Minha Conta</a>
+                        <a href="#" class="navbar__link">Atendimento</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navbar principal com departamentos -->
+            <div class="navbar__main">
+                <button class="navbar__departments-btn" data-dropdown-trigger="departments">
+                    <span class="navbar__departments-icon">☰</span>
+                    Departamentos
+                    <span class="navbar__departments-arrow">▼</span>
+                </button>
+
+                <!-- Menu principal horizontal -->
+                <ul class="navbar__menu">
+                    <li class="navbar__menu-item">
+                        <a href="#" class="navbar__menu-link">Cupons</a>
+                    </li>
+                    <li class="navbar__menu-item">
+                        <a href="#" class="navbar__menu-link">Mais Vendidos</a>
+                    </li>
+                    <li class="navbar__menu-item">
+                        <a href="#" class="navbar__menu-link">Hardware</a>
+                    </li>
+                    <li class="navbar__menu-item">
+                        <a href="#" class="navbar__menu-link">PC Gamer</a>
+                    </li>
+                    <li class="navbar__menu-item">
+                        <a href="#" class="navbar__menu-link">Periféricos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Dropdown de Departamentos -->
+        <div class="dropdown" id="departments" data-dropdown="departments">
+            <div class="dropdown__container">
+                <!-- Lista de categorias pai (esquerda) -->
+                <div class="dropdown__sidebar">
+                    <ul class="dropdown__category-list">
+                        <li class="dropdown__category-item dropdown__category-item--has-children" data-category="hardware">
+                            <a href="#" class="dropdown__category-link">
+                                <span class="dropdown__category-icon">🔧</span>
+                                Hardware
+                                <span class="dropdown__category-arrow">▶</span>
+                            </a>
+                        </li>
+                        <li class="dropdown__category-item dropdown__category-item--has-children" data-category="perifericos">
+                            <a href="#" class="dropdown__category-link">
+                                <span class="dropdown__category-icon">⌨️</span>
+                                Periféricos
+                                <span class="dropdown__category-arrow">▶</span>
+                            </a>
+                        </li>
+                        <li class="dropdown__category-item dropdown__category-item--has-children" data-category="computadores">
+                            <a href="#" class="dropdown__category-link">
+                                <span class="dropdown__category-icon">💻</span>
+                                Computadores
+                                <span class="dropdown__category-arrow">▶</span>
+                            </a>
+                        </li>
+                        <li class="dropdown__category-item dropdown__category-item--has-children" data-category="games">
+                            <a href="#" class="dropdown__category-link">
+                                <span class="dropdown__category-icon">🎮</span>
+                                Games
+                                <span class="dropdown__category-arrow">▶</span>
+                            </a>
+                        </li>
+                        <li class="dropdown__category-item" data-category="celular">
+                            <a href="#" class="dropdown__category-link">
+                                <span class="dropdown__category-icon">📱</span>
+                                Celular & Smartphone
+                            </a>
+                        </li>
+                        <li class="dropdown__category-item" data-category="tv">
+                            <a href="#" class="dropdown__category-link">
+                                <span class="dropdown__category-icon">📺</span>
+                                TV
+                            </a>
+                        </li>
+                        <li class="dropdown__category-item" data-category="audio">
+                            <a href="#" class="dropdown__category-link">
+                                <span class="dropdown__category-icon">🔊</span>
+                                Áudio
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <img class="dropdown__sidebar-image" src="https://placehold.co/300x500" alt="">
+
+                <!-- Conteúdo das subcategorias (direita) -->
+                <div class="dropdown__content">
+                    <!-- Hardware subcategories -->
+                    <div class="dropdown__subcategory" data-subcategory="hardware">
+                        <div class="dropdown__subcategory-header">
+                            <h3 class="dropdown__subcategory-title">Hardware</h3>
+                            <a href="#" class="dropdown__view-all">Ver tudo de Hardware</a>
+                        </div>
+                        <div class="dropdown__subcategory-columns">
+                            <div class="dropdown__column dropdown__with-image">
+                                <ul class="dropdown__sublist">
+                                    <li class="dropdown__subitem dropdown__subitem--clickable" data-has-children="true">
+                                        <button class="dropdown__sublink" data-toggle-children="disco-rigido">
+                                            Disco Rígido (HD)
+                                            <span class="dropdown__toggle-icon">+</span>
+                                        </button>
+                                        <ul class="dropdown__children" data-children="disco-rigido">
+                                            <li class="dropdown__child-item dropdown__child-item--clickable" data-has-grandchildren="true">
+                                                <button class="dropdown__child-link" data-toggle-grandchildren="hd-interno">
+                                                    HD Interno
+                                                    <span class="dropdown__toggle-icon">+</span>
+                                                </button>
+                                                <ul class="dropdown__grandchildren" data-grandchildren="hd-interno">
+                                                    <li class="dropdown__grandchild-item">
+                                                        <a href="#" class="dropdown__grandchild-link">HD 1TB</a>
+                                                    </li>
+                                                    <li class="dropdown__grandchild-item">
+                                                        <a href="#" class="dropdown__grandchild-link">HD 2TB</a>
+                                                    </li>
+                                                    <li class="dropdown__grandchild-item">
+                                                        <a href="#" class="dropdown__grandchild-link">HD 4TB</a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li class="dropdown__child-item">
+                                                <a href="#" class="dropdown__child-link">HD Externo</a>
+                                            </li>
+                                            <li class="dropdown__child-item">
+                                                <a href="#" class="dropdown__child-link">HD para Servidor</a>
+                                            </li>
+                                            
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown__subitem dropdown__subitem--clickable" data-has-children="true">
+                                        <button class="dropdown__sublink" data-toggle-children="ssd">
+                                            SSD
+                                            <span class="dropdown__toggle-icon">+</span>
+                                        </button>
+                                        <ul class="dropdown__children" data-children="ssd">
+                                            <li class="dropdown__child-item">
+                                                <a href="#" class="dropdown__child-link">SSD 2.5"</a>
+                                            </li>
+                                            <li class="dropdown__child-item">
+                                                <a href="#" class="dropdown__child-link">SSD M.2</a>
+                                            </li>
+                                            <li class="dropdown__child-item">
+                                                <a href="#" class="dropdown__child-link">SSD NVMe</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Processadores</a>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Placa de Vídeo</a>
+                                    </li>
+                                                                        <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Memória RAM</a>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Placa Mãe</a>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Fonte</a>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Coolers</a>
+                                    </li>
+                                </ul>
+                                <img src="https://placehold.co/300x500" alt=""/>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Periféricos subcategories -->
+                    <div class="dropdown__subcategory" data-subcategory="perifericos">
+                        <div class="dropdown__subcategory-header">
+                            <h3 class="dropdown__subcategory-title">Periféricos</h3>
+                            <a href="#" class="dropdown__view-all">Ver tudo de Periféricos</a>
+                        </div>
+                        <div class="dropdown__subcategory-columns">
+                            <div class="dropdown__column">
+                                <ul class="dropdown__sublist">
+                                    <li class="dropdown__subitem dropdown__subitem--clickable" data-has-children="true">
+                                        <button class="dropdown__sublink" data-toggle-children="teclados">
+                                            Teclados
+                                            <span class="dropdown__toggle-icon">+</span>
+                                        </button>
+                                        <ul class="dropdown__children" data-children="teclados">
+                                            <li class="dropdown__child-item">
+                                                <a href="#" class="dropdown__child-link">Teclado Mecânico</a>
+                                            </li>
+                                            <li class="dropdown__child-item">
+                                                <a href="#" class="dropdown__child-link">Teclado Gamer</a>
+                                            </li>
+                                            <li class="dropdown__child-item">
+                                                <a href="#" class="dropdown__child-link">Teclado Sem Fio</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Mouse</a>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Headset</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="dropdown__column">
+                                <ul class="dropdown__sublist">
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Monitor</a>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Webcam</a>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Mousepad</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Computadores subcategories -->
+                    <div class="dropdown__subcategory" data-subcategory="computadores">
+                        <div class="dropdown__subcategory-header">
+                            <h3 class="dropdown__subcategory-title">Computadores</h3>
+                            <a href="#" class="dropdown__view-all">Ver tudo de Computadores</a>
+                        </div>
+                        <div class="dropdown__subcategory-columns">
+                            <div class="dropdown__column">
+                                <ul class="dropdown__sublist">
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">PC Gamer</a>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Notebook</a>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">All in One</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Games subcategories -->
+                    <div class="dropdown__subcategory" data-subcategory="games">
+                        <div class="dropdown__subcategory-header">
+                            <h3 class="dropdown__subcategory-title">Games</h3>
+                            <a href="#" class="dropdown__view-all">Ver tudo de Games</a>
+                        </div>
+                        <div class="dropdown__subcategory-columns">
+                            <div class="dropdown__column">
+                                <ul class="dropdown__sublist">
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">PlayStation</a>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Xbox</a>
+                                    </li>
+                                    <li class="dropdown__subitem">
+                                        <a href="#" class="dropdown__sublink">Nintendo</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <script src="./navbar.js"></script>
+</body>
+</html>
