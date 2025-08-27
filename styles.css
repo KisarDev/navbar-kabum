@@ -7,16 +7,17 @@
 
 /* Variáveis CSS */
 :root {
-  --color-primary: #008bd4;
-  --color-primary-dark: #006ba1;
+  --color-primary: #D3A011;
+  --color-primary-dark: #FFBE10;
   --color-secondary: #ff6900;
-  --color-white: #ffffff;
-  --color-gray-100: #f8f9fa;
-  --color-gray-200: #e9ecef;
-  --color-gray-300: #dee2e6;
-  --color-gray-700: #495057;
-  --color-gray-800: #343a40;
-  --color-gray-900: #212529;
+  --color-bg-dropdown: #333;
+  --color-gray-100: #333;
+  --color-gray-200: #333;
+  --color-gray-300: #333;
+  --color-gray-700: #333;
+  --color-gray-800: #333;
+  --color-gray-900: #333;
+  --text-color: white;
   
   --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-size-sm: 0.875rem;
@@ -34,17 +35,23 @@
   --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+
+
 /* Componente Navbar */
 .navbar {
   font-family: var(--font-family);
   position: relative;
   z-index: 1000;
+  background-color: var(--color-bg-dropdown);
+  * {
+    color: var(--text-color) !important;
+  }
 }
 
 .navbar__container {
   max-width: 1200px;
   margin: 0 auto;
-  background: var(--color-white);
+  background: var(--color-bg-dropdown);
 }
 
 /* Header da navbar */
@@ -87,7 +94,7 @@
   display: flex;
   align-items: center;
   padding: var(--spacing-md) var(--spacing-lg);
-  background: var(--color-white);
+  background: var(--color-bg-dropdown);
   border-bottom: 1px solid var(--color-gray-200);
 }
 
@@ -98,7 +105,7 @@
   gap: var(--spacing-sm);
   padding: var(--spacing-md) var(--spacing-lg);
   background: var(--color-primary);
-  color: var(--color-white);
+  color: var(--color-bg-dropdown);
   border: none;
   border-radius: var(--border-radius);
   font-weight: 600;
@@ -157,7 +164,7 @@
   top: 100%;
   left: 0;
   right: 0;
-  background: var(--color-white);
+  background: var(--color-bg-dropdown);
   border: 1px solid var(--color-gray-200);
   border-top: none;
   box-shadow: var(--box-shadow);
@@ -166,6 +173,10 @@
   transform: translateY(-10px);
   transition: var(--transition);
   z-index: 999;
+
+  & * {
+    color: var(--text-color);
+  }
 }
 
 .dropdown.is-open {
@@ -197,7 +208,7 @@
 }
 
 .dropdown__category-item:hover {
-  background: var(--color-white);
+  background: var(--color-bg-dropdown);
 }
 
 .dropdown__category-item:hover .dropdown__category-link {
@@ -230,7 +241,7 @@
 .dropdown__content {
   flex: 1;
   padding: var(--spacing-lg);
-  background: var(--color-white);
+  background: var(--color-bg-dropdown);
   overflow-y: auto;
 }
 
@@ -399,7 +410,7 @@
 
 /* Estados ativos */
 .dropdown__category-item.is-active .dropdown__category-link {
-  background: var(--color-white);
+  background: var(--color-bg-dropdown);
   color: var(--color-primary);
   border-right: 3px solid var(--color-primary);
 }
@@ -490,7 +501,7 @@
   left: 0;
   width: 100%;
   max-width: 1200px;
-  background: var(--color-white);
+  background: var(--color-bg-dropdown);
   border: 1px solid var(--color-gray-200);
   border-top: none;
   box-shadow: var(--box-shadow);
@@ -505,6 +516,7 @@
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
+  max-width: min-content;
 }
 
 .dropdown__container {
@@ -517,7 +529,7 @@
 .dropdown__navigation {
   display: flex;
   flex: 1;
-  background: var(--color-white);
+  background: var(--color-bg-dropdown);
   border-right: 1px solid var(--color-gray-200);
 }
 
@@ -541,7 +553,7 @@
 }
 
 .dropdown__level--1 {
-  background: var(--color-white);
+  background: var(--color-bg-dropdown);
 }
 
 .dropdown__level--2 {
@@ -549,7 +561,7 @@
 }
 
 .dropdown__level--3 {
-  background: var(--color-white);
+  background: var(--color-bg-dropdown);
 }
 
 .dropdown__level--4 {
@@ -573,7 +585,7 @@
 }
 
 .dropdown__category-item:hover .dropdown__category-link {
-  color: var(--color-white);
+  color: var(--color-bg-dropdown);
 }
 
 .dropdown__category-item--has-children .dropdown__category-arrow {
